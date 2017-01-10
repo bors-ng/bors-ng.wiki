@@ -18,9 +18,11 @@ C-tags describe the current state of the issue.
 
 * [C-assigned]: A contributor, who does not have write access to the repo itself, is working on the issue. This is not needed if it's assigned within GitHub itself (but that's not always possible, unfortunately).
 * [C-blocked-on-external]: Something else needs to change before this issue can be completed.
+* [C-has-pr]: There exists an open pull request for this issue.
 
 [C-assigned]: https://github.com/bors-ng/bors-ng/labels/C-assigned
-[C-blocked]: https://github.com/bors-ng/bors-ng/labels/C-blocked
+[C-blocked-on-external]: https://github.com/bors-ng/bors-ng/labels/C-blocked-on-external
+[C-has-pr]: https://github.com/bors-ng/bors-ng/labels/C-has-pr
 
 ## I: issue description
 
