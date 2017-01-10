@@ -17,7 +17,7 @@ If you want to get started hacking on Bors-NG, these are the issues to pick up. 
 C-tags describe the current state of the issue.
 
 * [C-assigned]: A contributor, who does not have write access to the repo itself, is working on the issue. This is not needed if it's assigned within GitHub itself (but that's not always possible, unfortunately).
-* [C-blocked]: Something else needs to change before this issue can be completed.
+* [C-blocked-on-external]: Something else needs to change before this issue can be completed.
 
 [C-assigned]: https://github.com/bors-ng/bors-ng/labels/C-assigned
 [C-blocked]: https://github.com/bors-ng/bors-ng/labels/C-blocked
