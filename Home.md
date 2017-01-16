@@ -2,7 +2,7 @@
 
 ## How to use bors
 
-* [[How do I set up my repo so that bors will work right?]]
+* [[Why isn't bors working?]]
 
 ## How to contribute to bors
 
