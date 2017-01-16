@@ -1,0 +1,1 @@
+[This is a bug.](https://github.com/bors-ng/bors-ng/issues/18)
