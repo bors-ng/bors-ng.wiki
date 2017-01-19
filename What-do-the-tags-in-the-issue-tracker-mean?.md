@@ -10,9 +10,9 @@ If you want to get started hacking on Bors-NG, these are the issues to pick up. 
 [E-medium]: https://github.com/bors-ng/bors-ng/labels/E-medium
 [E-hard]: https://github.com/bors-ng/bors-ng/labels/E-hard
 
-# C: closure mechanics
+# C: do not work on this issue
 
-C-tags describe the current state of the issue.
+C-tags are "partially closed"; either there's already somebody working on it, or it's not possible right now.
 
 * [C-assigned]: A contributor, who does not have write access to the repo itself, is working on the issue. This is not needed if it's assigned within GitHub itself (but that's not always possible, unfortunately).
 * [C-blocked-on-external]: Something else needs to change before this issue can be completed.
