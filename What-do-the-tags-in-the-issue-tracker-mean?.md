@@ -1,3 +1,15 @@
+# A: area tags
+
+These refer to the component that the issue is in.
+
+* [A-testing]: The test suite
+* [A-frontend]: The dashboard page.
+* [A-batcher]: The backend task running stuff.
+
+[A-testing]: https://github.com/bors-ng/bors-ng/labels/A-testing
+[A-frontend]: https://github.com/bors-ng/bors-ng/labels/A-frontend
+[A-batcher]: https://github.com/bors-ng/bors-ng/labels/A-batcher
+
 # E: entry-level issues
 
 If you want to get started hacking on Bors-NG, these are the issues to pick up. Whoever filed it knows how to fix it (they might've even already done it), and is willing to guide someone else through it. If you're working on it, and have a question, ask please. We want to help.
