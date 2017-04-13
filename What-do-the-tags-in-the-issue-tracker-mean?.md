@@ -45,7 +45,7 @@ I-tags describe the kind of issue.
 * [I-ux]: Human factor failures
 * [I-enhancement]: Features that would be nice to have
 * [I-perf]: Always too slow
-* [I-intermittend]: an issue that only happens sometimes
+* [I-intermittent]: an issue that only happens sometimes
 
 [I-crash]: https://github.com/bors-ng/bors-ng/labels/I-crash
 [I-unsound]: https://github.com/bors-ng/bors-ng/labels/I-unsound
