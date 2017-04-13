@@ -3,12 +3,14 @@
 These refer to the component that the issue is in.
 
 * [A-testing]: The test suite
-* [A-frontend]: The dashboard page.
-* [A-batcher]: The backend task running stuff.
+* [A-frontend]: The dashboard page
+* [A-backend]: The backend task running stuff
+* [A-docs]: Incorrect or missing documentation
 
 [A-testing]: https://github.com/bors-ng/bors-ng/labels/A-testing
 [A-frontend]: https://github.com/bors-ng/bors-ng/labels/A-frontend
-[A-batcher]: https://github.com/bors-ng/bors-ng/labels/A-batcher
+[A-backend]: https://github.com/bors-ng/bors-ng/labels/A-backend
+[A-docs]: https://github.com/bors-ng/bors-ng/labels/A-docs
 
 # E: entry-level issues
 
@@ -38,17 +40,19 @@ C-tags are "partially closed"; either there's already somebody working on it, or
 
 I-tags describe the kind of issue.
 
-* [I-crash]: Internal server error, etc.
+* [I-crash]: Internal server error, etc
 * [I-unsound]: bors-ng is merging pull requests that break master!
-* [I-ux]: Human factor failures.
-* [I-enhancement]: Features that would be nice to have.
-* [I-perf]: Always too slow.
+* [I-ux]: Human factor failures
+* [I-enhancement]: Features that would be nice to have
+* [I-perf]: Always too slow
+* [I-intermittend]: an issue that only happens sometimes
 
 [I-crash]: https://github.com/bors-ng/bors-ng/labels/I-crash
 [I-unsound]: https://github.com/bors-ng/bors-ng/labels/I-unsound
 [I-ux]: https://github.com/bors-ng/bors-ng/labels/I-ux
 [I-enhancement]: https://github.com/bors-ng/bors-ng/labels/I-enhancement
 [I-perf]: https://github.com/bors-ng/bors-ng/labels/I-perf
+[I-intermittent]: https://github.com/bors-ng/bors-ng/labels/I-intermittent
 
 # L: language
 
