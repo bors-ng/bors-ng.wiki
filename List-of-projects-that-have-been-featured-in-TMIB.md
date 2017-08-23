@@ -16,7 +16,7 @@ If no other proposals are made, consult this list for projects that have been us
 * [panopaea](https://github.com/msiglreith/panopaea)
 * [option-t.js](https://github.com/saneyuki/option-t.js)
 * [crates.io](https://github.com/rust-lang/crates.io)
-* [documint](https://github.com/fusionapp/documint)
+* [documint](https://github.com/fusionapp/documint) and [entropy](https://github.com/fusionapp/entropy)
 * [jser.info](https://github.com/jser/jser.github.io)
 * [three.rs](https://github.com/kvark/three-rs)
 * [cargo-edit](https://github.com/killercup/cargo-edit)
@@ -24,3 +24,4 @@ If no other proposals are made, consult this list for projects that have been us
 * [rust-unic](https://github.com/behnam/rust-unic)
 * [cerebrumcorp](https://github.com/cerebrumcorp)
 * [gfx-rs](https://github.com/gfx-rs)
+* [pyvisa-py](https://github.com/pyvisa/pyvisa-py)
