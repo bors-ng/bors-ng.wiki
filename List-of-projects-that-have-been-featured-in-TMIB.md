@@ -1,5 +1,6 @@
 Consult this list to make sure the same project isn't featured twice:
 
+* [intellij-rust](https://github.com/redis/hiredis)
 * [IMA-WorldHealth](https://github.com/IMA-WorldHealth)
 * [nix-rust](https://github.com/nix-rust)
 * [hgrecco/pint](https://github.com/hgrecco/pint)
@@ -10,7 +11,6 @@ Consult this list to make sure the same project isn't featured twice:
 If no other proposals are made, consult this list for projects that have been using bors-ng for more than two months; make sure they're still using it before featuring them. @notriddle is trying to make sure that most of the featured projects *aren't* Rust, even though most of bors-ng's users currently are Rust users, because we want this tool to be adopted outside of that clique:
 
 * [hiredis](https://github.com/redis/hiredis); there are also a bunch of bindings that also use bors-ng, so list them too
-* [intellij-rust](https://github.com/redis/hiredis)
 * [semantic-rs](https://github.com/semantic-rs/semantic-rs)
 * [slide-rs](https://github.com/slide-rs)
 * [panopaea](https://github.com/msiglreith/panopaea)
