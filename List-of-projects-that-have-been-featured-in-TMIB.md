@@ -25,4 +25,4 @@ If no other proposals are made, consult this list for projects that have been us
 * [rust-unic](https://github.com/behnam/rust-unic)
 * [cerebrumcorp](https://github.com/cerebrumcorp)
 * [gfx-rs](https://github.com/gfx-rs)
-* [pyvisa-py](https://github.com/pyvisa/pyvisa-py)
+* [pyvisa](https://github.com/pyvisa/pyvisa)
